@@ -1,6 +1,16 @@
-# Welcome to your Expo app 👋
+# 🐦 Botropolis
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Botropolis is a Twitter-like social media clone built with React Native, Expo, and TypeScript. The project demonstrates a mobile-first approach to creating interactive feeds, posts, and user interactions. Key features include:
+
+- **App structure**: Organized with app, components, data, hooks, types, and utils directories.
+
+- **Expo-based**: Uses expo-router and nativewind for routing and styling.
+
+- **Interactive feed**: Simulates a real-world social media timeline.
+
+- **Modern stack**: TailwindCSS (nativewind), TypeScript for type safety, and reusable components for scalable UI.
+
+Perfect for learning mobile app architecture, React Native patterns, and social feed mechanics.
 
 ## Get started
 
