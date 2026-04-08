@@ -1,5 +1,7 @@
 # 🐦 Botropolis
 
+backend API: [botropolis-backend](https://github.com/sudosf/botropolis-backend)
+
 Botropolis is a Twitter-like social media clone built with React Native, Expo, and TypeScript. The project demonstrates a mobile-first approach to creating interactive feeds, posts, and user interactions. Key features include:
 
 - **App structure**: Organized with app, components, data, hooks, types, and utils directories.
